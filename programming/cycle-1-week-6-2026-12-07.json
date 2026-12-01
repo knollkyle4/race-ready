@@ -1,0 +1,458 @@
+{
+  "program": {
+    "meta": {
+      "title": "Week of December 7, 2026",
+      "subtitle": "December 7–13 · Cycle 1 · Week 6 · Dynamic effort, running and strongman",
+      "weekId": "2026-12-07"
+    },
+    "2026-12-07_mon": {
+      "dow": "MON",
+      "name": "Full Body | Banded Box Squat",
+      "theme": "Dynamic effort lower body",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "8–10 min · 2 rounds",
+          "items": [
+            "45 sec BikeErg",
+            "8 goblet squats",
+            "6 Cossack squats/side",
+            "10 band pull-aparts",
+            "8 single-leg glute bridges/side",
+            "6 bird dogs/side"
+          ]
+        },
+        {
+          "tag": "Primary Strength",
+          "title": "Dynamic Effort · Banded Box Squat · 10 × 2",
+          "items": [
+            "45–55% box squat 1RM bar weight + 15–20% band tension at standing height",
+            "RPE 5–6; rest 45–60 sec; maximum concentric intent",
+            "Ramp: empty bar × 10, light straight weight × 5, introduce bands × 3, working resistance × 2",
+            "Controlled descent, briefly settle while maintaining tension, explosive ascent; no rocking or relaxing",
+            "Secure bands and stable box; if no variation 1RM, use speed and technique",
+            "Record bar weight and band setup separately."
+          ],
+          "log": "weight",
+          "sets": 10
+        },
+        {
+          "tag": "Chest + Back",
+          "title": "3 rounds",
+          "items": [
+            "10 single-arm DB floor presses/side",
+            "10–12 prone incline DB rows",
+            "RPE 8–9; 1–2 RIR; rest 60–90 sec."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Hamstrings + Shoulders",
+          "title": "3 rounds",
+          "items": [
+            "10 barbell good mornings (RPE 7–8)",
+            "12–15 seated DB lateral raises",
+            "RPE 8–9; 1–2 RIR; rest 60–90 sec."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Arms + Core",
+          "title": "3 rounds",
+          "items": [
+            "10–12 EZ-bar preacher curls",
+            "12 DB cross-body triceps extensions/arm",
+            "8 weighted dead bugs/side",
+            "RPE 8–9; 1–2 RIR; rest 60–90 sec."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Optional Wildcard",
+          "title": "Knee & Ankle Capacity · 2 rounds",
+          "items": [
+            "10 Patrick step-downs/leg",
+            "15 standing single-leg calf raises/leg",
+            "20 tibialis raises"
+          ],
+          "log": "notes",
+          "optional": true
+        }
+      ]
+    },
+    "2026-12-08_tue": {
+      "dow": "TUE",
+      "name": "Hybrid | Olympic Development + Repeatable Output",
+      "theme": "Glycolytic repeatability and aerobic recovery",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "8–10 min · 2 rounds",
+          "items": [
+            "200 m RowErg",
+            "8 empty-bar good mornings",
+            "5 tall cleans or tall snatches",
+            "5 front squats or overhead squats",
+            "6 scapular pull-ups",
+            "8 alternating lateral lunges"
+          ]
+        },
+        {
+          "tag": "Olympic Lifting — Athlete’s Choice",
+          "title": "Every 2:30 × 6 · 15 min",
+          "items": [
+            "Choose ONE complex",
+            "A: 1 hang power clean + 1 squat clean + 1 push jerk",
+            "B: 1 hang power snatch + 1 squat snatch + 1 snatch balance",
+            "60–75% respective 1RM, limited by weakest movement; build gradually, crisp technique."
+          ],
+          "log": "weight",
+          "sets": 6
+        },
+        {
+          "tag": "CrossFit — CHASE THE CLOCK",
+          "title": "4 × 4-min intervals · 90 sec rest between · 20:30 elapsed",
+          "items": [
+            "15/12 cal RowErg",
+            "10 alternating double KB front-rack reverse lunges (2 × 44/26 lb)",
+            "Max quality strict pull-ups in remaining time",
+            "Score total strict pull-ups; record each interval; RPE 8–9",
+            "Scale to band-assisted pull-ups or challenging ring rows; avoid early failure; repeatable output."
+          ],
+          "log": "score"
+        },
+        {
+          "tag": "Body Armor",
+          "title": "3 rounds",
+          "items": [
+            "10 single-leg hip thrusts/leg",
+            "40-ft bottoms-up KB carry/arm",
+            "20–30 sec Copenhagen plank/side"
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Optional Wildcard",
+          "title": "Gymnastics · 6–8 min",
+          "items": [
+            "Controlled wall walks, 1–3 reps/set with adequate recovery"
+          ],
+          "log": "notes",
+          "optional": true
+        }
+      ]
+    },
+    "2026-12-09_wed": {
+      "dow": "WED",
+      "name": "Full Body | Bench Press",
+      "theme": "Horizontal pressing strength",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "8–10 min · 2 rounds",
+          "items": [
+            "45 sec easy SkiErg",
+            "8 scapular push-ups",
+            "10 band face pulls",
+            "8 light DB bench presses",
+            "6 lateral step-ups/leg",
+            "8 bodyweight good mornings"
+          ]
+        },
+        {
+          "tag": "Primary Strength",
+          "title": "Traditional Effort · Bench Press · 6 × 3",
+          "items": [
+            "80–85% 1RM; RPE 8; rest 2–3 min",
+            "Ramp: empty bar × 10, 40% × 6, 55% × 5, 70% × 3, 77% × 1",
+            "Stable upper back, consistent touch point and bar path."
+          ],
+          "log": "weight",
+          "sets": 6
+        },
+        {
+          "tag": "Quads + Back",
+          "title": "3 rounds",
+          "items": [
+            "8–10 DB lateral step-ups/leg",
+            "8–10 barbell Pendlay rows",
+            "RPE 8–9; 1–2 RIR; rest 60–90 sec."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Hamstrings + Shoulders",
+          "title": "3 rounds",
+          "items": [
+            "10–12 slider hamstring curls",
+            "10 half-kneeling single-arm landmine presses/side",
+            "RPE 8–9; 1–2 RIR; rest 60–90 sec."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Arms + Core",
+          "title": "3 rounds",
+          "items": [
+            "10–12 supinating DB curls",
+            "10–12 EZ-bar skull crushers",
+            "8–12 hanging straight-leg raises",
+            "RPE 8–9; 1–2 RIR; rest 60–90 sec."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Optional Wildcard",
+          "title": "Rotational Strength · 2 rounds",
+          "items": [
+            "8 landmine rotations/side",
+            "8 side plank reach-throughs/side",
+            "12 band woodchops/side"
+          ],
+          "log": "notes",
+          "optional": true
+        }
+      ]
+    },
+    "2026-12-10_thu": {
+      "dow": "THU",
+      "name": "Hybrid | Running + Short CrossFit",
+      "theme": "Oxidative development and short burner",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "6–8 min",
+          "items": [
+            "2 min brisk walk progressing to easy jog",
+            "10 ankle rocks/side",
+            "10 calf raises",
+            "10 alternating reverse lunges",
+            "20 m A-skips",
+            "20 m high knees",
+            "2 × 40 m relaxed accelerations"
+          ]
+        },
+        {
+          "tag": "Aerobic Development",
+          "title": "30-min continuous aerobic run",
+          "items": [
+            "RPE 4–5; comfortable conversational pace",
+            "Walking breaks as needed; no prescribed distance or pace",
+            "Record distance, average pace, heart rate if available",
+            "Rest 2–3 min before metcon."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "CrossFit — HEAVY METAL",
+          "title": "12-9-6 for time · 10-min cap",
+          "items": [
+            "Double DB push press (2 × 50/35 lb)",
+            "Toes-to-bar",
+            "Target 5–8 min; score completion time",
+            "Scale to hanging knee raises; choose DBs for efficient sets and overhead control."
+          ],
+          "log": "time"
+        },
+        {
+          "tag": "Body Armor",
+          "title": "3 rounds",
+          "items": [
+            "12–15 bent-knee single-leg calf raises/leg",
+            "6 each prone Y-T-W raises",
+            "25 sec half-kneeling Pallof hold/side"
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Optional Wildcard",
+          "title": "Mobility · 6–8 min",
+          "items": [
+            "45 sec ankle dorsiflexion stretch/side",
+            "60 sec couch stretch/side",
+            "45 sec hamstring stretch/side",
+            "8 thoracic rotations/side"
+          ],
+          "log": "notes",
+          "optional": true
+        }
+      ]
+    },
+    "2026-12-11_fri": {
+      "dow": "FRI",
+      "name": "Full Body | Sumo Deadlift",
+      "theme": "Posterior chain strength",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "8–10 min · 2 rounds",
+          "items": [
+            "45 sec easy BikeErg",
+            "8 KB deadlifts",
+            "8 glute bridges",
+            "8 banded lat pulldowns",
+            "6 alternating step-back lunges/leg",
+            "6 bird dogs/side"
+          ]
+        },
+        {
+          "tag": "Primary Strength",
+          "title": "Traditional Effort · Sumo Deadlift · 5 × 3",
+          "items": [
+            "RPE 7.5–8; rest 2–3 min; dead-stop reps",
+            "Ramp through 4–5 increasingly heavy warm-up sets, reducing reps",
+            "Hip positioning, knee tracking, trunk bracing and tension before lift",
+            "Establish variation-specific baseline; no conventional deadlift percentages."
+          ],
+          "log": "weight",
+          "sets": 5
+        },
+        {
+          "tag": "Chest + Back",
+          "title": "3 rounds",
+          "items": [
+            "10–12 DB incline hex presses",
+            "10 single-arm DB seal rows/side",
+            "RPE 8–9; 1–2 RIR; rest 60–90 sec."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Quads + Delts",
+          "title": "3 rounds",
+          "items": [
+            "8 DB front-rack walking lunges/leg (2–3 RIR)",
+            "12–15 chest-supported rear-delt raises",
+            "RPE 8–9; 1–2 RIR; rest 60–90 sec."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Arms + Core",
+          "title": "3 rounds",
+          "items": [
+            "10–12 drag curls",
+            "10–12 close-grip DB floor presses",
+            "25 sec weighted side plank/side",
+            "RPE 8–9; 1–2 RIR; rest 60–90 sec."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Optional Wildcard",
+          "title": "Shoulder Durability · 2 rounds",
+          "items": [
+            "30 sec KB arm bar/side",
+            "15 band external rotations/side",
+            "10 scapular wall slides"
+          ],
+          "log": "notes",
+          "optional": true
+        }
+      ]
+    },
+    "2026-12-12_sat": {
+      "dow": "SAT",
+      "name": "Hybrid | Power + Strongman + CrossFit",
+      "theme": "Phosphagen power, loaded endurance and mixed-modal conditioning",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "8–10 min · 2 rounds",
+          "items": [
+            "45 sec easy Assault Bike",
+            "8 KB swings",
+            "6 alternating lateral lunges",
+            "5 light sandbag cleans",
+            "5 hand-release push-ups",
+            "40-ft light farmer carry"
+          ]
+        },
+        {
+          "tag": "Power — EXPLOSIVE STARTS",
+          "title": "Every 2 min × 6 · 12 min",
+          "items": [
+            "8 sec Assault Bike sprint + 112 sec recovery",
+            "Build toward near-maximal output; maintain consistent peak power",
+            "Record peak watts or RPM each set; stop if output declines substantially or execution deteriorates."
+          ],
+          "log": "round",
+          "sets": 6
+        },
+        {
+          "tag": "Strongman — WORKHORSE",
+          "title": "3 sets for quality · not for time",
+          "items": [
+            "4 alternating sandbag cleans to shoulder",
+            "50-ft right shoulder sandbag carry",
+            "50-ft left shoulder sandbag carry",
+            "100-ft sandbag bear-hug carry",
+            "Suggested 100/70 lb sandbag; rest 2–3 min between sets",
+            "Controlled transitions, minimal unnecessary breaks; record weight."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "CrossFit — ROUGH TERRAIN",
+          "title": "15-min AMRAP",
+          "items": [
+            "12/10 cal SkiErg",
+            "10 lateral box jump-overs (24/20 in)",
+            "8 alternating single-arm KB hang clean & jerks (53/35 lb)",
+            "Score rounds + reps; RPE 7–8 building toward 9 in closing minutes",
+            "Sustainable movement and efficient transitions; no prescribed rest; step-over substitution if soreness or fatigue warrants."
+          ],
+          "log": "score"
+        },
+        {
+          "tag": "Body Armor",
+          "title": "2 rounds",
+          "items": [
+            "6–8 reverse Nordic curls",
+            "12 banded serratus wall slides",
+            "6 single-leg balance with reach/leg"
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Fill the Sleeves",
+          "title": "3 rounds",
+          "items": [
+            "12 incline DB hammer curls",
+            "12 single-arm DB overhead triceps extensions/arm",
+            "DB lateral raise mechanical drop set: 10 strict + 5 partials",
+            "Rest 45–60 sec; controlled hypertrophy, not conditioning",
+            "Reduce strongman or Fill the Sleeves to 2 sets if accumulated fatigue warrants."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Optional Wildcard",
+          "title": "Recovery · 5–8 min",
+          "items": [
+            "Forearm, shoulder and hip mobility"
+          ],
+          "log": "notes",
+          "optional": true
+        }
+      ]
+    },
+    "2026-12-13_sun": {
+      "dow": "SUN",
+      "name": "Rest + Recovery",
+      "theme": "Recovery",
+      "blocks": [
+        {
+          "tag": "Optional Wildcard",
+          "title": "No structured training",
+          "items": [
+            "Easy walking, stretching, joint mobility or foam rolling",
+            "Prioritize sleep, hydration, nutrition and recovery"
+          ],
+          "log": "notes",
+          "optional": true
+        }
+      ]
+    }
+  }
+}
