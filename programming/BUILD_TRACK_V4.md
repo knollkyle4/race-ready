@@ -15,3 +15,8 @@ Supported log types: weight, notes, score (AMRAP), time, round, dual. Unknown ty
 
 ## Connection health
 V4 Settings lists published weeks. A feed failure shows a warning and retains all cloud programming and athlete data. After a week is cached, it remains available even if the source is unavailable or an index entry is removed. No expiring GitHub credential or personal token is stored in V4; it reads this public repository's fixed raw URL.
+
+## Cross-chat handoff and November 30 repair
+The connection is installed and operational. A later Build Track session incorrectly treated it as unavailable and committed the December 7–13 file without publishing its approval entry. That missing entry has now been added, with exact SHA-256 a739bc1fbd23ee1015b69395b5eec781432188ad3fd2a281b4c5f8982bdac93d. Never reproduce that omission: both the JSON and approval index commit are required.
+
+Use the Sites database tools to verify programming_publications.week_id and assignments.date after the signed-in app refreshes. The owner-private app's service credential alone supplies no athlete identity; GET /api/training with only that credential returns 401 and does not imply publishing is broken. The optional POST /api/programming/sync also requires PROGRAMMING_PUBLISH_TOKEN; its secret is held by Sites and must never be printed or committed. Do not reset credentials merely to verify a week. If authentication prevents a refresh, leave the publication staged in the approval feed and clearly request Refresh cloud in the already-signed-in app; do not misreport live import as verified.
