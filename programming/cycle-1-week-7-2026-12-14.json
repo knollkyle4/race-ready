@@ -1,0 +1,356 @@
+{
+  "program": {
+    "meta": {
+      "title": "Week of December 14, 2026",
+      "subtitle": "December 14–20 · Cycle 1 · Week 7 · Race Week",
+      "weekId": "2026-12-14"
+    },
+    "2026-12-14_mon": {
+      "dow": "MON",
+      "name": "Strength & Horsepower",
+      "theme": "STRENGTH — Strength Retention · ~65 min",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "7 min · 2 rounds",
+          "items": [
+            "45 sec easy RowErg",
+            "8 goblet squats",
+            "6 Cossack squats per side",
+            "10 band pull-aparts",
+            "8 glute bridges",
+            "6 bird dogs per side"
+          ]
+        },
+        {
+          "tag": "Explosive Power",
+          "title": "Every 75 sec × 4 sets · 5 min",
+          "items": [
+            "2 standing broad jumps",
+            "Reset between reps. Land under control."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Primary Strength",
+          "title": "Barbell Back Squat · 4 × 3",
+          "items": [
+            "77–82% 1RM. Cap the effort at RPE 8 and rest 2–3 min.",
+            "Ramp-up: Empty bar × 8, 40% × 5, 55% × 4, 65% × 3 and 72% × 1.",
+            "If Saturday’s training is still in your legs, start at the low end of the squat range."
+          ],
+          "log": "weight",
+          "sets": 4
+        },
+        {
+          "tag": "Bodybuilding — Chest + Back",
+          "title": "3 rounds",
+          "items": [
+            "10 neutral-grip DB floor presses",
+            "12–15 seated band rows",
+            "Rest 60–90 sec after each round."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Bodybuilding — Hamstrings + Delts",
+          "title": "3 rounds",
+          "items": [
+            "6 hamstring walkouts",
+            "12 DB scaption raises",
+            "Rest 60 sec after each round.",
+            "If walkouts are unfamiliar, use a 20-sec long-lever heel-dig bridge hold."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Fill the Sleeves + Core",
+          "title": "2 rounds",
+          "items": [
+            "10–12 supinating DB curls",
+            "12–15 band triceps pressdowns",
+            "20–25 sec long-lever plank",
+            "Rest 60 sec after each round.",
+            "Keep about 3 reps in reserve on the accessories."
+          ],
+          "log": "notes"
+        }
+      ]
+    },
+    "2026-12-15_tue": {
+      "dow": "TUE",
+      "name": "Ignition",
+      "theme": "POWER — Olympic Technique + Aerobic Intervals · ~60 min",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "8 min · 2 rounds",
+          "items": [
+            "45 sec easy BikeErg",
+            "8 empty-bar RDLs",
+            "5 muscle cleans or muscle snatches",
+            "5 front squats or overhead squats",
+            "8 scapular push-ups",
+            "30 single-unders",
+            "Match the barbell warm-up to your chosen lift."
+          ]
+        },
+        {
+          "tag": "Olympic Lifting",
+          "title": "Position Doubles · 5 sets",
+          "items": [
+            "Choose power clean or power snatch.",
+            "1 rep from above the knee",
+            "Reset",
+            "1 rep from the floor",
+            "60–65% of your chosen lift’s 1RM. Rest 90–120 sec between sets."
+          ],
+          "log": "weight",
+          "sets": 5
+        },
+        {
+          "tag": "Aerobic Intervals",
+          "title": "Assault Bike · 4 × 3 min",
+          "items": [
+            "RPE 6–7. Cycle easy for 90 sec between efforts.",
+            "Record average watts or calories for each work interval.",
+            "Set your opening effort at an output you can match on the fourth interval."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Body Armor",
+          "title": "3 easy rounds",
+          "items": [
+            "20-sec supported split-squat hold per side",
+            "8 prone trap raises per side",
+            "8 forearm wall slides",
+            "10 side-lying hip adductions per side",
+            "Rest 60 sec between rounds."
+          ],
+          "log": "notes"
+        }
+      ]
+    },
+    "2026-12-16_wed": {
+      "dow": "WED",
+      "name": "Speed Strength & Muscle",
+      "theme": "POWER — Submaximal Bench Clusters · ~60 min",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "8 min · 2 rounds",
+          "items": [
+            "45 sec easy BikeErg",
+            "10 band pull-aparts",
+            "8 scapular push-ups",
+            "8 light DB bench presses",
+            "6 lateral step-ups per leg",
+            "8 bodyweight good mornings"
+          ]
+        },
+        {
+          "tag": "Primary Strength",
+          "title": "Barbell Bench Press · 4 × (2 + 1)",
+          "items": [
+            "RPE 6. Perform a double, rack the bar for 15–20 sec, then perform a single.",
+            "Rest 2 min between complete clusters.",
+            "Ramp-up: Empty bar × 10, light weight × 5 and a moderate set × 3.",
+            "Lighten the bench if the singles slow down."
+          ],
+          "log": "weight",
+          "sets": 4
+        },
+        {
+          "tag": "Builder 1 — Back + Quads",
+          "title": "2 rounds",
+          "items": [
+            "12–15 band lat pulldowns",
+            "8 supported lateral step-downs per leg",
+            "Rest 60–90 sec between rounds. Leave 3–4 reps in reserve."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Builder 2 — Chest + Posterior Chain + Core",
+          "title": "2 rounds",
+          "items": [
+            "12–15 standing band chest flyes",
+            "8 GHD hip extensions",
+            "20-sec side plank per side",
+            "Rest 60–90 sec between rounds. Leave 3–4 reps in reserve."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Easy Aerobic",
+          "title": "12 min continuous",
+          "items": [
+            "BikeErg at RPE 4. Keep your grip relaxed."
+          ],
+          "log": "notes"
+        }
+      ]
+    },
+    "2026-12-17_thu": {
+      "dow": "THU",
+      "name": "Flow State — Optional Recovery",
+      "theme": "RECOVERY — Aerobic Mixed-Modal · ~35 min",
+      "blocks": [
+        {
+          "tag": "Aerobic Flow",
+          "title": "24 min · 3 continuous cycles",
+          "items": [
+            "4 min AirRunner walk",
+            "4 min easy SkiErg",
+            "RPE 3–4. Let your breathing set the pace. Complete rest is also an option."
+          ],
+          "log": "notes",
+          "optional": true
+        },
+        {
+          "tag": "Active Mobility",
+          "title": "8–10 min · 2 easy rounds",
+          "items": [
+            "5 standing hip circles each direction, per side",
+            "8 controlled calf raises",
+            "8 wall slides",
+            "30-sec gentle active couch stretch per side"
+          ],
+          "log": "notes",
+          "optional": true
+        }
+      ]
+    },
+    "2026-12-18_fri": {
+      "dow": "FRI",
+      "name": "Restore & Prime",
+      "theme": "RECOVERY — Active Mobility & Race Priming · 45 min",
+      "blocks": [
+        {
+          "tag": "Aerobic Warm-Up",
+          "title": "10 min",
+          "items": [
+            "5 min BikeErg",
+            "5 min AirRunner brisk walk or easy jog",
+            "Keep both at RPE 3–4."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Lower-Body Active Mobility",
+          "title": "10 min · 2 controlled rounds",
+          "items": [
+            "6 alternating 90/90 hip switches total",
+            "6 bodyweight ATG split squats per leg",
+            "5 Cossack squats per side",
+            "10 slant-board ankle rocks per side"
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Upper-Body Active Mobility",
+          "title": "10 min · 2 controlled rounds",
+          "items": [
+            "6 quadruped thoracic rotations per side",
+            "8 scapular push-ups",
+            "8 band pass-throughs",
+            "5 prone Y-T-W reps each",
+            "8 wrist pronation/supination reps per side"
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Stability & Coordination",
+          "title": "8 min · 2 rounds for quality",
+          "items": [
+            "1 light KB Turkish get-up per side",
+            "5 single-leg balance reaches per leg",
+            "25 ft bear crawl",
+            "8 half-kneeling Pallof presses per side"
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Race Primer",
+          "title": "4 min · Every 2 min × 2",
+          "items": [
+            "5-sec Assault Bike acceleration at about 85–90% effort",
+            "Easy spin for the remainder of the interval.",
+            "If you feel flat or heavy, spin easy for all 4 min."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Finish",
+          "title": "3 min",
+          "items": [
+            "Relaxed breathing and gentle hip and forearm mobility.",
+            "Work through ranges you can actively control. Keep the session at RPE 3–4 overall."
+          ],
+          "log": "notes"
+        }
+      ]
+    },
+    "2026-12-19_sat": {
+      "dow": "SAT",
+      "name": "XC Race Day",
+      "theme": "RACER SPECIFIC — Competition",
+      "blocks": [
+        {
+          "tag": "Pre-Race Build Readiness",
+          "title": "8–12 min",
+          "items": [
+            "2 min brisk walk",
+            "10 air squats",
+            "8 alternating reverse lunges",
+            "10 arm circles each direction",
+            "15 band pull-aparts",
+            "8 standing trunk rotations per side",
+            "10 wrist circles each direction",
+            "2 × 10 sec quick feet",
+            "Time the warm-up around staging and keep your forearms fresh."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Race",
+          "title": "XC Competition",
+          "items": [
+            "Once the field settles, relax your grip where the terrain allows. Use easier sections to recover your breathing."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Post-Race",
+          "title": "Recovery and race log",
+          "items": [
+            "Walk easily as tolerated.",
+            "Log race duration, class finish and overall finish.",
+            "Log best lap and late-race lap times.",
+            "Log session RPE and grip or forearm fatigue.",
+            "Log the main physical or technical limiter."
+          ],
+          "log": "notes"
+        }
+      ]
+    },
+    "2026-12-20_sun": {
+      "dow": "SUN",
+      "name": "Recover — Optional Recovery",
+      "theme": "RECOVERY — Easy Movement",
+      "blocks": [
+        {
+          "tag": "Optional Recovery",
+          "title": "15–25 min · RPE 2–3",
+          "items": [
+            "Choose easy walking, cycling or gentle mobility, or take the day off.",
+            "Monday and Tuesday after the race are active reentry days with controlled running and grip-sparing work."
+          ],
+          "log": "notes",
+          "optional": true
+        }
+      ]
+    }
+  }
+}
