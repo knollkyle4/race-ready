@@ -1,0 +1,412 @@
+{
+  "program": {
+    "meta": {
+      "title": "Week of December 7, 2026",
+      "subtitle": "December 7–13 · Cycle 1 · Week 6 · Five-day development",
+      "weekId": "2026-12-07"
+    },
+    "2026-12-07_mon": {
+      "dow": "MON",
+      "name": "Force & Velocity",
+      "theme": "Dynamic strength, power and hypertrophy · 65 min",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "7 minutes · 2 rounds",
+          "items": [
+            "45 sec Assault Bike",
+            "8 goblet squats",
+            "6 lateral lunges/side",
+            "10 band pull-aparts",
+            "8 glute bridges",
+            "6 bird dogs/side"
+          ]
+        },
+        {
+          "tag": "Power Development",
+          "title": "Every 75 sec × 4 · 5 min",
+          "items": [
+            "3 seated box jumps each set",
+            "Explosive takeoff, controlled landing and full reset between repetitions."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Primary Strength",
+          "title": "Banded Box Squat · Dynamic Effort · 8 × 2",
+          "items": [
+            "Bar weight 45–55% squat 1RM plus 15–20% band resistance at lockout.",
+            "RPE 5–6. Rest 45–60 sec.",
+            "Ramp-up: Empty bar × 8, 30% × 5, 40% × 3, introduce bands × 2.",
+            "Maintain explosive bar speed."
+          ],
+          "log": "weight",
+          "sets": 8
+        },
+        {
+          "tag": "Functional Bodybuilding — Chest & Back",
+          "title": "3 rounds",
+          "items": [
+            "Bar dips × 8–12",
+            "Chest-supported DB row × 10–12",
+            "Rest 60–90 sec after each round.",
+            "Use weighted dips if appropriate. Keep 2–3 reps in reserve for Tuesday's Olympic lifting."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Functional Bodybuilding — Hamstrings & Delts",
+          "title": "3 rounds",
+          "items": [
+            "Leg curl attachment × 12–15",
+            "Seated DB lateral raise × 12–15",
+            "Rest 60 sec between rounds."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Fill the Sleeves + Core",
+          "title": "3 rounds",
+          "items": [
+            "EZ-bar preacher curl × 10–12",
+            "Rolling DB triceps extension × 10–12",
+            "Weighted dead bug × 8/side",
+            "Rest 60 sec between rounds. Bodybuilding intensity generally RPE 8–9, 1–2 reps in reserve."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Body Armor",
+          "title": "2 rounds",
+          "items": [
+            "Tib bar raise × 15",
+            "Standing calf raise × 15"
+          ],
+          "log": "notes"
+        }
+      ]
+    },
+    "2026-12-08_tue": {
+      "dow": "TUE",
+      "name": "Power & Capacity",
+      "theme": "Olympic lifting, CrossFit and athleticism · 66 min",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "8 minutes · 2 rounds",
+          "items": [
+            "45 sec RowErg",
+            "8 empty-bar RDLs",
+            "5 muscle cleans or muscle snatches",
+            "5 front squats or overhead squats",
+            "6 scapular pull-ups",
+            "30 single-unders"
+          ]
+        },
+        {
+          "tag": "Olympic Weightlifting — Athlete's Choice",
+          "title": "Olympic Complex · Every 2:30 × 6",
+          "items": [
+            "Choose one complex.",
+            "Clean & Jerk: 1 hang power clean + 1 squat clean + 1 push jerk.",
+            "Snatch: 1 hang power snatch + 1 squat snatch + 1 snatch balance.",
+            "60–75% of respective 1RM, limited by the weakest movement. Prioritize technique and explosive execution."
+          ],
+          "log": "weight",
+          "sets": 6
+        },
+        {
+          "tag": "CrossFit — REDLINE",
+          "title": "18-minute AMRAP",
+          "items": [
+            "15/12 RowErg calories",
+            "12 alternating double KB front-rack reverse lunges — 2 × 35/26 lb",
+            "40 double-unders",
+            "10 weighted sit-ups — 20/14 lb wall ball",
+            "Target RPE 7–8. Score rounds and additional reps."
+          ],
+          "log": "score"
+        },
+        {
+          "tag": "Functional Bodybuilding",
+          "title": "3 rounds",
+          "items": [
+            "Leg extension attachment × 12–15",
+            "Chest-supported rear-delt fly × 15",
+            "Single-leg hip thrust × 10/leg",
+            "Rest 60 sec between rounds. Keep 2–3 reps in reserve."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Athleticism & Body Armor",
+          "title": "2 rounds for quality",
+          "items": [
+            "Lateral shuffle — 25 ft each direction",
+            "Single-leg balance reach × 5/leg",
+            "Copenhagen plank — 20 sec/side",
+            "Banded serratus punch × 12/side"
+          ],
+          "log": "notes"
+        }
+      ]
+    },
+    "2026-12-09_wed": {
+      "dow": "WED",
+      "name": "Brute Strength",
+      "theme": "Absolute strength and hypertrophy · 70 min",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "7 minutes · 2 rounds",
+          "items": [
+            "45 sec BikeErg",
+            "8 KB deadlifts",
+            "6 Cossack squats/side",
+            "8 glute bridges",
+            "10 band face pulls",
+            "6 bird dogs/side"
+          ]
+        },
+        {
+          "tag": "Primary Strength",
+          "title": "Sumo Deadlift · Traditional Effort · 5 × 3",
+          "items": [
+            "RPE 7.5–8. Rest 2–3 min. Focus on position and force production.",
+            "Ramp-up: Light weight × 5, moderate weight × 4, progressively heavier weight × 3, approximately 90% of working weight × 1.",
+            "Use RPE until a reliable sumo deadlift baseline is established."
+          ],
+          "log": "weight",
+          "sets": 5
+        },
+        {
+          "tag": "Functional Bodybuilding — Chest & Back",
+          "title": "3 rounds",
+          "items": [
+            "DB incline hex press × 10–12",
+            "Supinated ring row × 10–12",
+            "Rest 60–90 sec between rounds."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Functional Bodybuilding — Hamstrings & Delts",
+          "title": "3 rounds",
+          "items": [
+            "Leg curl attachment × 12–15",
+            "Half-kneeling single-arm landmine press × 10/side",
+            "Rest 60–90 sec between rounds."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Fill the Sleeves + Core",
+          "title": "3 rounds",
+          "items": [
+            "DB Zottman curl × 10–12",
+            "EZ-bar skull crusher × 10–12",
+            "Barbell rollout × 8–10",
+            "Rest 60 sec between rounds."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Body Armor",
+          "title": "2 rounds",
+          "items": [
+            "Peterson step-up × 8/leg",
+            "Band external rotation × 12/side"
+          ],
+          "log": "notes"
+        }
+      ]
+    },
+    "2026-12-10_thu": {
+      "dow": "THU",
+      "name": "Flow State — Optional Recovery",
+      "theme": "Aerobic development and active mobility · 40–45 min",
+      "blocks": [
+        {
+          "tag": "Aerobic Development",
+          "title": "30-minute continuous run",
+          "items": [
+            "AirRunner or outdoors.",
+            "RPE 4–5. Conversational breathing. Walk breaks as needed.",
+            "Choose a comfortable pace and distance.",
+            "If deadlift-related soreness affects running mechanics, substitute 15 min BikeErg followed by 15 min easy SkiErg.",
+            "Complete rest is also an option."
+          ],
+          "log": "notes",
+          "optional": true
+        },
+        {
+          "tag": "Active Mobility",
+          "title": "2 rounds for quality",
+          "items": [
+            "90/90 hip transitions × 8/side",
+            "Slant board ankle rocks × 10/side",
+            "Supported hip airplane × 5/side",
+            "Quadruped thoracic rotation × 8/side",
+            "Prone Y-T-W × 5 each",
+            "Wrist pronation/supination × 10/side"
+          ],
+          "log": "notes",
+          "optional": true
+        }
+      ]
+    },
+    "2026-12-11_fri": {
+      "dow": "FRI",
+      "name": "Strength & Combustion",
+      "theme": "Strength, hypertrophy and intervals · 70 min",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "7 minutes · 2 rounds",
+          "items": [
+            "45 sec SkiErg",
+            "10 band pull-aparts",
+            "8 scapular push-ups",
+            "8 light DB bench presses",
+            "6 alternating step-ups",
+            "8 bodyweight good mornings"
+          ]
+        },
+        {
+          "tag": "Primary Strength",
+          "title": "Barbell Bench Press · Traditional Effort · 6 × 3",
+          "items": [
+            "80–85% 1RM. RPE 7–8. Rest 2 min.",
+            "Ramp-up: Empty bar × 10, 40% × 5, 55% × 4, 70% × 2, 77% × 1."
+          ],
+          "log": "weight",
+          "sets": 6
+        },
+        {
+          "tag": "Functional Bodybuilding — Quads & Back",
+          "title": "3 rounds",
+          "items": [
+            "DB cyclist squat × 12",
+            "Wide-grip chest-supported DB row × 12",
+            "Rest 60–90 sec between rounds. Keep 2–3 reps in reserve for Saturday."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Fill the Sleeves",
+          "title": "3 rounds",
+          "items": [
+            "EZ-bar drag curl × 12",
+            "DB Tate press × 12",
+            "Lean-away DB lateral raise × 12/side",
+            "Rest 60 sec between rounds."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Interval Weight Training — COMBUSTION",
+          "title": "3 rounds · approximately 14 min",
+          "items": [
+            "10 alternating weighted-vest reverse lunges — total reps",
+            "2 minutes hard BikeErg",
+            "2 minutes easy BikeErg recovery",
+            "Use a light-to-moderate vest. RPE 7–8 during hard intervals.",
+            "Record distance or average watts for each hard interval. Maintain repeatable output."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Body Armor",
+          "title": "2 rounds",
+          "items": [
+            "Bent-knee calf raise × 15",
+            "Pallof press × 10/side"
+          ],
+          "log": "notes"
+        }
+      ]
+    },
+    "2026-12-12_sat": {
+      "dow": "SAT",
+      "name": "The All-Terrain Athlete",
+      "theme": "Practical strength, aerobic endurance and muscle · 69 min",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "7 minutes · 2 rounds",
+          "items": [
+            "45 sec Assault Bike",
+            "8 KB swings",
+            "6 lateral step-ups/leg",
+            "8 ring rows",
+            "25 ft lateral shuffle each direction"
+          ]
+        },
+        {
+          "tag": "Practical Strength — WORKHORSE",
+          "title": "3 rounds for quality",
+          "items": [
+            "100 lb sandbag clean to shoulder × 4 alternating",
+            "Sandbag bear-hug carry — 100 ft",
+            "Heavy DB farmer carry — 50 ft",
+            "Rest 90–120 sec between rounds. Use the 25 ft indoor lane.",
+            "Keep repetitions controlled and powerful. Work for quality."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Aerobic Mixed-Modal — ROUGH TERRAIN",
+          "title": "30 minutes continuous",
+          "items": [
+            "400 m AirRunner",
+            "400 m SkiErg",
+            "10 wall balls — 20/14 lb",
+            "12/10 Assault Bike calories",
+            "10 alternating lateral box step-overs",
+            "RPE 5–6. Sustain movement and breathing. Keep wall-ball sets comfortable and repeatable.",
+            "Record total rounds, average heart rate if available and overall RPE. Use those entries to track aerobic output."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Functional Bodybuilding",
+          "title": "3 rounds",
+          "items": [
+            "Strict chin-up × 6–8",
+            "Ring push-up × 10–15",
+            "Incline DB hammer curl × 10–12",
+            "Rest 60 sec between rounds. Keep approximately 2–3 reps in reserve.",
+            "Reduce chin-up or curl volume if grip fatigue is substantial after WORKHORSE."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Body Armor",
+          "title": "2 rounds",
+          "items": [
+            "Tib bar raise × 15",
+            "Single-leg balance reach × 5/leg"
+          ],
+          "log": "notes"
+        }
+      ]
+    },
+    "2026-12-13_sun": {
+      "dow": "SUN",
+      "name": "Recover & Explore — Optional Recovery",
+      "theme": "Recovery and recreation",
+      "blocks": [
+        {
+          "tag": "Optional Recovery",
+          "title": "20–40 minutes · RPE 2–4",
+          "items": [
+            "Choose easy rucking, recreational hiking, easy cycling, active mobility or complete rest.",
+            "Keep the effort easy before race week."
+          ],
+          "log": "notes",
+          "optional": true
+        }
+      ]
+    }
+  }
+}
