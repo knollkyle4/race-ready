@@ -1,0 +1,317 @@
+{
+  "program": {
+    "meta": {
+      "title": "Week of December 21, 2026",
+      "subtitle": "December 21–27 · Cycle 1 · Week 8 · Christmas Week",
+      "weekId": "2026-12-21"
+    },
+    "2026-12-21_mon": {
+      "dow": "MON",
+      "name": "Back in Motion",
+      "theme": "RECOVERY — Active Reentry · 50–55 min",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "7 min",
+          "items": [
+            "3 min easy BikeErg",
+            "8 ankle rocks per side",
+            "8 glute bridges",
+            "6 bodyweight reverse lunges total",
+            "6 standing trunk rotations per side"
+          ]
+        },
+        {
+          "tag": "Continuous Run",
+          "title": "20 min",
+          "items": [
+            "AirRunner or outdoors at RPE 4–5.",
+            "Start easy and let your stride settle. Take walk breaks if race soreness changes how you run.",
+            "Record total distance and session RPE."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Lower-Body Bodybuilding",
+          "title": "3 rounds",
+          "items": [
+            "12–15 leg extensions",
+            "12–15 leg curls",
+            "Rest 60–90 sec after each round. Keep 3–4 reps in reserve.",
+            "Use 2 rounds if the race left your legs particularly sore."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Body Armor + Core",
+          "title": "2 rounds",
+          "items": [
+            "15 tib bar raises",
+            "20-sec seated bent-knee calf hold per side, heel slightly raised",
+            "8 supine heel taps per side",
+            "6 controlled 90/90 hip switches total",
+            "Rest 45–60 sec after each round. Use your stride to set the running pace. Aim to finish moving more freely than you started."
+          ],
+          "log": "notes"
+        }
+      ]
+    },
+    "2026-12-22_tue": {
+      "dow": "TUE",
+      "name": "Second Wind",
+      "theme": "ENGINE BUILDER — Run–Bike Aerobic Intervals · 55–60 min",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "7 min",
+          "items": [
+            "3 min easy AirRunner walk progressing to a jog",
+            "Then 2 rounds: 8 air squats, 6 lateral lunges total and 8 scapular wall slides."
+          ]
+        },
+        {
+          "tag": "Run–Bike Intervals",
+          "title": "24 min · 3 cycles",
+          "items": [
+            "4 min AirRunner run at RPE 5–6",
+            "4 min BikeErg at RPE 4–5",
+            "Move directly between stations. Let the third run match the first.",
+            "Log total running distance. If Monday’s run left your calves heavy, use an easy jog–walk for the running portions."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Bodybuilding — Chest + Back",
+          "title": "3 rounds",
+          "items": [
+            "6–10 bodyweight bar dips",
+            "10–12 chest-supported DB rows",
+            "Rest 60–90 sec after each round. Keep about 3 reps in reserve.",
+            "Use elevated push-ups if the bars irritate your hands or wrists. If gripping dumbbells is still uncomfortable, perform 12 controlled prone W raises in place of rows."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Arms + Body Armor",
+          "title": "2 rounds",
+          "items": [
+            "10 DB concentration curls per arm",
+            "12 light side-lying DB external rotations per side",
+            "20-sec hollow-body hold",
+            "Rest 60 sec after each round. Keep the dumbbell work light enough that forearm fatigue stays in the background."
+          ],
+          "log": "notes"
+        }
+      ]
+    },
+    "2026-12-23_wed": {
+      "dow": "WED",
+      "name": "Brute Strength",
+      "theme": "STRENGTH — Zercher Squat Baseline · 60–65 min",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "8 min · 2 rounds",
+          "items": [
+            "45 sec easy BikeErg",
+            "6 goblet squats",
+            "6 empty-bar strict presses",
+            "4 unloaded split-jerk footwork reps",
+            "15-sec light Zercher hold"
+          ]
+        },
+        {
+          "tag": "Olympic Technique",
+          "title": "Split Jerk From the Rack · Every 90 sec × 5",
+          "items": [
+            "1 split jerk at 50–60% of clean and jerk 1RM.",
+            "Use a consistent landing and recover to a stable finish.",
+            "Skip this block if the rack position or lockout still feels uncomfortable after the race."
+          ],
+          "log": "weight",
+          "sets": 5
+        },
+        {
+          "tag": "Primary Strength",
+          "title": "Zercher Squat · 4 × 3",
+          "items": [
+            "RPE 6–7. Rest 2–3 min.",
+            "Ramp up with empty bar × 6, light weight × 5 and moderate weight × 3.",
+            "Use the first set to establish your working load. Cap at RPE 6 if the Zercher position is new to you.",
+            "If it bothers your elbows, use a familiar back squat for 4 × 3 at RPE 6–7.",
+            "Log load and RPE. Make your fourth triple look like your first."
+          ],
+          "log": "weight",
+          "sets": 4
+        },
+        {
+          "tag": "Builder 1 — Chest + Back",
+          "title": "3 rounds",
+          "items": [
+            "10–12 low-incline DB squeeze presses",
+            "10 two-hand landmine rows",
+            "Rest 60–90 sec after each round."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Builder 2 — Glutes + Rear Delts",
+          "title": "2 rounds",
+          "items": [
+            "10–12 barbell hip thrusts",
+            "12–15 band reverse flyes",
+            "Rest 60–90 sec after each round."
+          ],
+          "log": "notes"
+        }
+      ]
+    },
+    "2026-12-24_thu": {
+      "dow": "THU",
+      "name": "Flow State — Optional Recovery",
+      "theme": "RECOVERY — Aerobic Flush & Active Mobility · 30–35 min",
+      "blocks": [
+        {
+          "tag": "Aerobic Flush",
+          "title": "20–25 min",
+          "items": [
+            "Brisk outdoor walk at RPE 3–4. Use the BikeErg if you prefer indoors.",
+            "Finish with legs and forearms feeling fresher. Complete rest is also an option."
+          ],
+          "log": "notes",
+          "optional": true
+        },
+        {
+          "tag": "Active Mobility",
+          "title": "8–10 min · 2 easy rounds",
+          "items": [
+            "5 supported hip airplanes per side",
+            "8 controlled calf raises",
+            "6 open-book thoracic rotations per side",
+            "8 wrist pronation and supination reps per side"
+          ],
+          "log": "notes",
+          "optional": true
+        }
+      ]
+    },
+    "2026-12-25_fri": {
+      "dow": "FRI",
+      "name": "12 Days of Christmas",
+      "theme": "CROSSFIT — Race Ready Holiday Special · 66–68 min",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "8 min · 2 rounds",
+          "items": [
+            "60 sec RowErg",
+            "5 kip swings",
+            "5 scapular pull-ups",
+            "5 empty-bar hang power cleans",
+            "5 empty-bar front squats",
+            "5 empty-bar push presses",
+            "20 single-unders"
+          ]
+        },
+        {
+          "tag": "Gymnastics Skill — Bar Muscle-Up",
+          "title": "8–10 min of quality practice",
+          "items": [
+            "2 × 5 hollow-to-arch kip swings",
+            "2 × 3 high chest-to-bar pull-ups",
+            "2 × 3 low-bar assisted transitions",
+            "2–3 controlled bar muscle-up attempts if ready",
+            "Rest sufficiently between attempts. If you haven’t established a consistent muscle-up, practice it here while fresh and use the scaled movement in the metcon."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "CrossFit — 12 Days of Christmas",
+          "title": "For time · 45-minute cap",
+          "items": [
+            "1 bar muscle-up",
+            "2 squat cleans — 115/75 lb",
+            "3 shoulder-to-overhead — 115/75 lb",
+            "4 bar-facing burpees",
+            "5 deadlifts — 115/75 lb",
+            "6 toes-to-bar",
+            "7 KB swings — 53/35 lb",
+            "8 box jump-overs — 24/20 in",
+            "9 wall balls — 20/14 lb",
+            "10 SkiErg calories",
+            "11 alternating DB snatches — 50/35 lb",
+            "12 Assault Bike calories",
+            "Follow the song: round 1 is 1; round 2 is 2–1; round 3 is 3–2–1. Continue through round 12: 12–11–10–9–8–7–6–5–4–3–2–1.",
+            "Estimated target: 35–45 min. Start controlled and build effort, RPE 7–9.",
+            "Score completion time or total work completed at the cap.",
+            "Scale bar muscle-up to 2 chest-to-bar pull-ups or 2 regular pull-ups. Scale barbell loads to 95/65 lb, toes-to-bar to hanging knee raises, and box jump-overs to box step-overs. Scale KB swings to 35/26 lb and DB snatches to 35/25 lb."
+          ],
+          "log": "time"
+        },
+        {
+          "tag": "Cooldown",
+          "title": "5 min",
+          "items": [
+            "Easy walking, relaxed breathing and gentle forearm and shoulder mobility."
+          ],
+          "log": "notes"
+        }
+      ]
+    },
+    "2026-12-26_sat": {
+      "dow": "SAT",
+      "name": "Road Work",
+      "theme": "BUILDER — Travel Strength & Aerobic Work · 35–45 min",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "5 min",
+          "items": [
+            "Brisk walk",
+            "8 air squats",
+            "6 hip hinges",
+            "6 standing trunk rotations per side"
+          ]
+        },
+        {
+          "tag": "Bodyweight Builder",
+          "title": "3 rounds for quality",
+          "items": [
+            "6–8 supported single-leg sit-to-stands per leg from a stable chair",
+            "10 single-leg glute bridges per leg",
+            "6 prone swimmers",
+            "6 side-plank reach-throughs per side",
+            "Rest 60 sec between rounds. Keep the sets smooth and leave a few reps in reserve.",
+            "Use a two-leg sit-to-stand if needed. Take 2 rounds if Friday’s metcon is still in your legs."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Aerobic Work",
+          "title": "20–25 min",
+          "items": [
+            "Brisk walk or easy hike at RPE 3–4.",
+            "This block can stand on its own if travel compresses the day."
+          ],
+          "log": "notes"
+        }
+      ]
+    },
+    "2026-12-27_sun": {
+      "dow": "SUN",
+      "name": "Recover — Optional Recovery",
+      "theme": "RECOVERY — Easy Movement",
+      "blocks": [
+        {
+          "tag": "Optional Recovery",
+          "title": "15–25 min",
+          "items": [
+            "Choose easy walking, cycling or gentle mobility, or take the day off."
+          ],
+          "log": "notes",
+          "optional": true
+        }
+      ]
+    }
+  }
+}
