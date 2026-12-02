@@ -25,6 +25,13 @@
       "sha256": "b78c496a0d7edd0284fa04b965ff5b613a00246f5127be847d3489269c908903",
       "approved": true,
       "publishedAt": "2026-12-02T16:35:27.711Z"
+    },
+    {
+      "weekId": "2026-12-21",
+      "path": "programming/cycle-1-week-8-2026-12-21.json",
+      "sha256": "99c05212b28ee03f9e422c1a80307f286908ba4bd539689e46a08883986648bc",
+      "approved": true,
+      "publishedAt": "2026-12-02T18:00:21.206Z"
     }
   ]
 }
