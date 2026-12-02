@@ -18,6 +18,13 @@
         "replacesSha256": "a739bc1fbd23ee1015b69395b5eec781432188ad3fd2a281b4c5f8982bdac93d",
         "revision": 2
       }
+    },
+    {
+      "weekId": "2026-12-14",
+      "path": "programming/cycle-1-week-7-2026-12-14.json",
+      "sha256": "b78c496a0d7edd0284fa04b965ff5b613a00246f5127be847d3489269c908903",
+      "approved": true,
+      "publishedAt": "2026-12-02T16:35:27.711Z"
     }
   ]
 }
