@@ -1,0 +1,400 @@
+{
+  "program": {
+    "meta": {
+      "title": "Race Ready | Reignition",
+      "subtitle": "December 28–January 3 · Bridge Week · Structured Variability",
+      "weekId": "2026-12-28"
+    },
+    "2026-12-28_mon": {
+      "dow": "MON",
+      "name": "Maximum Horsepower",
+      "theme": "Strength · Power · Structural Strength · Estimated 60–75 min",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "8–10 min · Progressive movement",
+          "items": [
+            "2 min backward walking",
+            "8 alternating shin-box transitions",
+            "6 squat-to-Cossack transitions per side",
+            "8 deep squat ankle rocks per side",
+            "6 walking lunges with overhead reach per side",
+            "10 low-amplitude pogo hops",
+            "Progressive squat warm-up sets before working weights."
+          ],
+          "log": "notes",
+          "demos": [
+            {
+              "label": "Shin-box transitions",
+              "url": "https://www.youtube.com/watch?v=MvGqnuR4b2c",
+              "itemIndex": 1
+            },
+            {
+              "label": "Squat-to-Cossack transitions",
+              "url": "https://www.youtube.com/watch?v=wO7stwmwJSQ",
+              "itemIndex": 2
+            },
+            {
+              "label": "Deep squat ankle rocks",
+              "url": "https://www.youtube.com/watch?v=I7c16QMGNW8",
+              "itemIndex": 3
+            },
+            {
+              "label": "Walking lunge with overhead reach",
+              "url": "https://www.youtube.com/watch?v=ZREHb_-VRhA",
+              "itemIndex": 4
+            },
+            {
+              "label": "Low-amplitude pogo hops",
+              "url": "https://www.youtube.com/watch?v=PdhY2bCMJgQ",
+              "itemIndex": 5
+            }
+          ]
+        },
+        {
+          "tag": "A — Strength",
+          "title": "Back Squat · Wave Loading · 6 working sets",
+          "items": [
+            "Wave 1: 5 @ 72%, 3 @ 80%, 2 @ 85% of 1RM.",
+            "Wave 2: 5 @ 75%, 3 @ 82%, 2 @ 87% of 1RM.",
+            "Rest 2–3 min between sets and 3–4 min between waves. Cap RPE at 8."
+          ],
+          "log": "weight",
+          "sets": 6
+        },
+        {
+          "tag": "B — Explosive Power",
+          "title": "5 sets",
+          "items": [
+            "2 seated box jumps",
+            "2 lateral bounds per side",
+            "Rest 90 sec. Explosive takeoff, controlled landings, step down."
+          ],
+          "log": "notes",
+          "demos": [
+            {
+              "label": "Seated box jumps",
+              "url": "https://www.youtube.com/watch?v=yhBwqIvXHgw",
+              "itemIndex": 0
+            }
+          ]
+        },
+        {
+          "tag": "C — Dynamic Effort",
+          "title": "Bench Press · 6 × 3",
+          "items": [
+            "50–60% 1RM; light chains if familiar.",
+            "Rest 60–90 sec. Controlled lowering and maximum concentric intent."
+          ],
+          "log": "weight",
+          "sets": 6
+        },
+        {
+          "tag": "D — Structural Strength",
+          "title": "Staggered-stance Landmine RDL · 3 × 10 per leg",
+          "items": [
+            "RPE 7; rest 90 sec."
+          ],
+          "log": "notes",
+          "demos": [
+            {
+              "label": "Staggered-stance landmine RDL",
+              "url": "https://www.youtube.com/watch?v=5cVTlYS0nE0"
+            }
+          ]
+        },
+        {
+          "tag": "D — Structural Strength",
+          "title": "Standing calf raise · 3 × 15",
+          "items": [
+            "Two-second stretch at the bottom."
+          ],
+          "log": "notes"
+        }
+      ]
+    },
+    "2026-12-29_tue": {
+      "dow": "TUE",
+      "name": "The Expedition",
+      "theme": "Aerobic capacity · Muscular endurance · Athletic locomotion",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "Approximately 6 min",
+          "items": [
+            "2 min brisk walking",
+            "10 leg swings per leg",
+            "6 adductor rock-backs per side",
+            "5 single-leg balance reaches per side",
+            "20 sec A-marches",
+            "20 sec lateral shuffles"
+          ],
+          "log": "notes",
+          "demos": [
+            {
+              "label": "Adductor rock-backs",
+              "url": "https://www.youtube.com/watch?v=J8OQT6wd_PQ",
+              "itemIndex": 2
+            },
+            {
+              "label": "Single-leg balance reaches",
+              "url": "https://www.youtube.com/watch?v=3SeIV5Bsg00",
+              "itemIndex": 3
+            },
+            {
+              "label": "A-marches",
+              "url": "https://www.youtube.com/watch?v=c8il_EjiBWQ",
+              "itemIndex": 4
+            }
+          ]
+        },
+        {
+          "tag": "The Expedition",
+          "title": "50 min · One continuous clock",
+          "items": [
+            "Establish — 10 min AirRunner walk/jog.",
+            "Climb — 8 min BikeErg, gradually increasing resistance.",
+            "Traverse — 6 min alternating 30 sec box step-ups / 30 sec walking.",
+            "Sustain — 10 min BikeErg, steady output.",
+            "Navigate — 6 min alternating 30 sec lateral shuffles / 60 sec walking.",
+            "Return — 10 min AirRunner walk/jog.",
+            "RPE 4–6; sustainable throughout. Running and locomotion outdoors if conditions permit. Use BikeErg, not Assault Bike."
+          ],
+          "log": "notes"
+        }
+      ]
+    },
+    "2026-12-30_wed": {
+      "dow": "WED",
+      "name": "Muscle Factory",
+      "theme": "BUILDER — Hypertrophy · Approximately 60–65 min",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "7–8 min · 1–2 relaxed passes",
+          "items": [
+            "6 cat-cows",
+            "5 shoulder CARs per arm",
+            "8 prone swimmers",
+            "6 thoracic rotations per side",
+            "10 band pull-aparts",
+            "Light rehearsal sets of the opening exercises."
+          ],
+          "log": "notes",
+          "demos": [
+            {
+              "label": "Shoulder CARs",
+              "url": "https://www.youtube.com/watch?v=7JODWO1K4YI",
+              "itemIndex": 1
+            },
+            {
+              "label": "Prone swimmers",
+              "url": "https://www.youtube.com/watch?v=MWv37t-HUKg",
+              "itemIndex": 2
+            },
+            {
+              "label": "Quadruped thoracic rotations",
+              "url": "https://www.youtube.com/watch?v=cLEI3hm98PA",
+              "itemIndex": 3
+            }
+          ]
+        },
+        {
+          "tag": "A — Chest & Back",
+          "title": "Antagonistic Superset · 4 sets (13–15 min)",
+          "items": [
+            "10 single-arm landmine floor presses per arm (chest-focused)",
+            "12 chest-supported elbows-out DB rows",
+            "Perform both movements together, then rest 90 sec after each pairing. RPE 7–8."
+          ],
+          "log": "notes",
+          "demos": [
+            {
+              "label": "Single-arm landmine floor press",
+              "url": "https://www.youtube.com/watch?v=fw_4FpH96Nw",
+              "itemIndex": 0
+            }
+          ]
+        },
+        {
+          "tag": "B — Quads & Hamstrings",
+          "title": "Antagonistic Superset · 3 sets (11–13 min)",
+          "items": [
+            "10–12 DB cyclist squats — 3-sec eccentric",
+            "10–12 lying leg curls — 2-sec squeeze",
+            "Perform both movements together, then rest 90 sec after each pairing. RPE 7–8."
+          ],
+          "log": "notes",
+          "demos": [
+            {
+              "label": "DB cyclist squat",
+              "url": "https://www.youtube.com/watch?v=eFU0kYsCPCo",
+              "itemIndex": 0
+            }
+          ]
+        },
+        {
+          "tag": "C — Quads, Delts & Core",
+          "title": "Giant Set · 3 sets (12–14 min)",
+          "items": [
+            "12 single-leg extensions per leg",
+            "12–15 DB lateral raises",
+            "12 weighted reverse crunches",
+            "Perform all three movements in order, then rest 90 sec after each round. RPE 7–8."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "D — Arms",
+          "title": "Rest-Pause Superset · 2 rounds (8–10 min)",
+          "items": [
+            "12 EZ-bar reverse-grip curls; rest 20 sec, then perform 4–6 additional reps.",
+            "12 single-arm band overhead triceps extensions per arm; rest 20 sec, then perform 4–6 additional reps per arm.",
+            "Complete the two exercises in order. Rest 90 sec between rounds."
+          ],
+          "log": "notes"
+        }
+      ]
+    },
+    "2026-12-31_thu": {
+      "dow": "THU",
+      "name": "The Combine",
+      "theme": "Olympic power · Athletic power · Sprint engine · Mixed-modal performance",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "Progressive movement",
+          "items": [
+            "60 sec BikeErg",
+            "20 sec A-skips",
+            "20 sec carioca",
+            "4 inchworms",
+            "4 world’s greatest stretches per side",
+            "6 PVC pass-throughs",
+            "Progressive empty-bar clean and jerk preparation."
+          ],
+          "log": "notes",
+          "demos": [
+            {
+              "label": "A-skips",
+              "url": "https://www.youtube.com/watch?v=c8il_EjiBWQ",
+              "itemIndex": 1
+            },
+            {
+              "label": "Carioca",
+              "url": "https://www.youtube.com/watch?v=CMeuCmzKf84",
+              "itemIndex": 2
+            },
+            {
+              "label": "World's greatest stretch",
+              "url": "https://www.youtube.com/watch?v=9Jsnv8wmN7Y",
+              "itemIndex": 4
+            },
+            {
+              "label": "PVC pass-throughs",
+              "url": "https://www.youtube.com/watch?v=-SjunOgLHOE",
+              "itemIndex": 5
+            }
+          ]
+        },
+        {
+          "tag": "Event 1 — Olympic Power",
+          "title": "Clean & Jerk · 8 individual lifts",
+          "items": [
+            "Lifts 1–2: 60% of 1RM.",
+            "Lifts 3–4: 65%.",
+            "Lifts 5–6: 70%.",
+            "Lifts 7–8: 75%.",
+            "Rest 90–120 sec between lifts; score heaviest technically sound lift.",
+            "Recover 3–5 min before Event 2."
+          ],
+          "log": "weight",
+          "sets": 8
+        },
+        {
+          "tag": "Event 2 — Athletic Power",
+          "title": "Standing broad jump · 5 attempts",
+          "items": [
+            "Rest 60–90 sec between attempts. Score best distance.",
+            "Recover 3 min before Event 3."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Event 3 — Sprint Engine",
+          "title": "BikeErg · 6 × 20 sec hard / 100 sec easy",
+          "items": [
+            "RPE 8–9. Score average watts and drop-off.",
+            "Recover 5 min before Event 4."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "Event 4 — The Gauntlet",
+          "title": "For time · 15-min cap",
+          "items": [
+            "500 m AirRunner",
+            "30 wall balls — 20 lb",
+            "20 lateral box step-overs — 20 in",
+            "15 hand-release push-ups",
+            "10 burpee box jump-overs — 24 in",
+            "500 m BikeErg",
+            "RPE 7–8. Score completion time."
+          ],
+          "log": "time"
+        }
+      ]
+    },
+    "2027-01-01_fri": {
+      "dow": "FRI",
+      "name": "Off the Clock",
+      "theme": "TRAVEL · FAMILY · RECOVERY",
+      "blocks": [
+        {
+          "tag": "Off the Clock",
+          "title": "No mandatory training",
+          "items": [
+            "Travel, family time and recreational activity.",
+            "No mandatory workouts or makeup sessions."
+          ],
+          "log": "notes",
+          "optional": true
+        }
+      ]
+    },
+    "2027-01-02_sat": {
+      "dow": "SAT",
+      "name": "Off the Clock",
+      "theme": "TRAVEL · FAMILY · RECOVERY",
+      "blocks": [
+        {
+          "tag": "Off the Clock",
+          "title": "No mandatory training",
+          "items": [
+            "Travel, family time and recreational activity.",
+            "No mandatory workouts or makeup sessions."
+          ],
+          "log": "notes",
+          "optional": true
+        }
+      ]
+    },
+    "2027-01-03_sun": {
+      "dow": "SUN",
+      "name": "Off the Clock",
+      "theme": "TRAVEL · FAMILY · RECOVERY",
+      "blocks": [
+        {
+          "tag": "Off the Clock",
+          "title": "No mandatory training",
+          "items": [
+            "Travel, family time and recreational activity.",
+            "No mandatory workouts or makeup sessions."
+          ],
+          "log": "notes",
+          "optional": true
+        }
+      ]
+    }
+  }
+}
