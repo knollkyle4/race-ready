@@ -35,17 +35,21 @@
     },
     {
       "weekId": "2026-12-28",
-      "path": "programming/cycle-1-week-9-2026-12-28-r3.json",
-      "sha256": "143b6580f25e8da1ea9bea1976ded547edbaa07c9eafea81648f9bae9bbbcbd3",
+      "path": "programming/cycle-1-week-9-2026-12-28-r4.json",
+      "sha256": "62c4d85ab817899a013dd40a55d4f4e1a680f50a1385c979730c14fc6c92c7de",
       "approved": true,
-      "publishedAt": "2026-12-26T00:13:32.118Z",
+      "publishedAt": "2026-12-26T13:45:40.253Z",
       "correction": {
-        "replacesSha256": "d3771876ef088da703b62c2c9ee4f84cfe70bd2cbfa20c0a953b36cf3a95fcae",
-        "revision": 3,
+        "replacesSha256": "143b6580f25e8da1ea9bea1976ded547edbaa07c9eafea81648f9bae9bbbcbd3",
+        "revision": 4,
         "ancestors": [
           {
             "sha256": "abc5d87ff75b71da7a212990962774be4a019ac827d9debfedf55b485d72b383",
             "revision": 1
+          },
+          {
+            "sha256": "d3771876ef088da703b62c2c9ee4f84cfe70bd2cbfa20c0a953b36cf3a95fcae",
+            "revision": 2
           }
         ]
       }
