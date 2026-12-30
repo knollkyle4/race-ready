@@ -1,0 +1,163 @@
+{
+  "program": {
+    "meta": {
+      "title": "Race Ready 2027 | IGNITION — Mobility Track",
+      "subtitle": "January 4–10, 2027 · Cycle 1 · Week 1 · Mobility Track",
+      "weekId": "2027-01-04"
+    },
+    "2027-01-04_mon": {
+      "dow": "MON",
+      "name": "Mobility Track — Hips & Squat Range",
+      "theme": "Front squat, jumps and lower-body recovery · 8–10 min",
+      "blocks": [
+        {
+          "tag": "Mobility Track",
+          "title": "8 min of movement + up to 2 min transitions",
+          "items": [
+            "Knee-to-wall ankle mobilizations — 60 sec per side",
+            "Supine band-assisted hamstring stretch — 60 sec per side; use a towel if no band",
+            "Half-kneeling hip flexor stretch with gentle posterior pelvic tilt — 60 sec per side",
+            "Foam roller thoracic extensions — 2 min; substitute seated thoracic extensions over a chair",
+            "Equipment: Band and foam roller optional.",
+            "Morning or evening, separate from Build Track. Move slowly, breathe steadily, and stay in a comfortable pain-free range. Do not force range of motion."
+          ],
+          "log": "notes",
+          "optional": true,
+          "noteLabel": "Mobility notes (optional)"
+        }
+      ]
+    },
+    "2027-01-05_tue": {
+      "dow": "TUE",
+      "name": "Mobility Track — Athletic Range",
+      "theme": "Locomotion, handstand positioning and aerobic work · 8–10 min",
+      "blocks": [
+        {
+          "tag": "Mobility Track",
+          "title": "8 min of movement + up to 2 min transitions",
+          "items": [
+            "Bent-knee calf mobilization against wall — 60 sec per side",
+            "Side-lying open book rotations — 60 sec per side",
+            "Gentle wrist flexion and extension mobilizations — 2 min total",
+            "Supported standing hip CARs — 60 sec per side",
+            "Equipment: Bodyweight; wall or sturdy support.",
+            "Morning or evening, separate from Build Track. Move slowly, breathe steadily, and stay in a comfortable pain-free range. Do not force range of motion."
+          ],
+          "log": "notes",
+          "optional": true,
+          "noteLabel": "Mobility notes (optional)"
+        }
+      ]
+    },
+    "2027-01-06_wed": {
+      "dow": "WED",
+      "name": "Mobility Track — Front Rack & Upper-Body Reset",
+      "theme": "Clean and jerk, dips, rows and pressing · 8–10 min",
+      "blocks": [
+        {
+          "tag": "Mobility Track",
+          "title": "8 min of movement + up to 2 min transitions",
+          "items": [
+            "Bench-supported lat stretch with palms up as comfortable — 2 min",
+            "Doorway pec stretch — 60 sec per side; keep elbow below shoulder if needed",
+            "Unloaded forearm pronation and supination — 60 sec per side",
+            "Supine active hamstring extensions — 60 sec per side",
+            "Equipment: Bench or sturdy chair and doorway; all shoulder positions pain-free.",
+            "Morning or evening, separate from Build Track. Move slowly, breathe steadily, and stay in a comfortable pain-free range. Do not force range of motion."
+          ],
+          "log": "notes",
+          "optional": true,
+          "noteLabel": "Mobility notes (optional)"
+        }
+      ]
+    },
+    "2027-01-07_thu": {
+      "dow": "THU",
+      "name": "Mobility Track — Restore & Release",
+      "theme": "Optional recovery; gentle complementary work · 8–10 min",
+      "blocks": [
+        {
+          "tag": "Mobility Track",
+          "title": "8 min of movement + up to 2 min transitions",
+          "items": [
+            "Foam roll calves — 60 sec per side; substitute gentle calf stretch",
+            "Supine figure-four stretch — 60 sec per side",
+            "Gentle neck rotations and side bends — 2 min total",
+            "Supine 90/90 breathing — 2 min",
+            "Equipment: Foam roller optional. Keep this independent of optional Build Track ground flow.",
+            "Morning or evening, separate from Build Track. Move slowly, breathe steadily, and stay in a comfortable pain-free range. Do not force range of motion."
+          ],
+          "log": "notes",
+          "optional": true,
+          "noteLabel": "Mobility notes (optional)"
+        }
+      ]
+    },
+    "2027-01-08_fri": {
+      "dow": "FRI",
+      "name": "Mobility Track — Pre-Performance Mobility",
+      "theme": "Gentle primer; no fatigue or aggressive end-range loading · 6–8 min",
+      "blocks": [
+        {
+          "tag": "Mobility Track",
+          "title": "6 min of movement + up to 2 min transitions",
+          "items": [
+            "Supported ankle CARs — 45 sec per side",
+            "Seated active hip internal/external rotation — 45 sec per side",
+            "Wall slides — 90 sec",
+            "Relaxed wrist circles and hand opening/closing — 90 sec",
+            "Equipment: Bodyweight; wall.",
+            "Morning or evening, separate from Build Track. Move slowly, breathe steadily, and stay in a comfortable pain-free range. Do not force range of motion."
+          ],
+          "log": "notes",
+          "optional": true,
+          "noteLabel": "Mobility notes (optional)"
+        }
+      ]
+    },
+    "2027-01-09_sat": {
+      "dow": "SAT",
+      "name": "Mobility Track — Post-Session Reset",
+      "theme": "Relaxed whole-body recovery after today's effort · 8–10 min",
+      "blocks": [
+        {
+          "tag": "Mobility Track",
+          "title": "8 min of movement + up to 2 min transitions",
+          "items": [
+            "Half-kneeling hip flexor stretch — 60 sec per side",
+            "Standing straight-knee calf stretch — 60 sec per side",
+            "Child’s pose with lateral reach — 60 sec per side",
+            "Gentle forearm flexor and extensor stretches — 60 sec per arm, split between the two positions",
+            "Equipment: Bodyweight. Prefer evening or after cooling down; keep intensity mild.",
+            "Morning or evening, separate from Build Track. Move slowly, breathe steadily, and stay in a comfortable pain-free range. Do not force range of motion."
+          ],
+          "log": "notes",
+          "optional": true,
+          "noteLabel": "Mobility notes (optional)"
+        }
+      ]
+    },
+    "2027-01-10_sun": {
+      "dow": "SUN",
+      "name": "Mobility Track — Full-Body Reset",
+      "theme": "Rest day; movement quality and preparation for next week · 8–10 min",
+      "blocks": [
+        {
+          "tag": "Mobility Track",
+          "title": "8 min of movement + up to 2 min transitions",
+          "items": [
+            "90/90 hip switches with controlled pauses — 2 min",
+            "Adductor rockbacks — 60 sec per side",
+            "Side-lying thoracic windmills — 60 sec per side",
+            "Supported deep squat with comfortable weight shifts — 2 min",
+            "Equipment: Bodyweight; sturdy support if needed.",
+            "Morning or evening, separate from Build Track. Move slowly, breathe steadily, and stay in a comfortable pain-free range. Do not force range of motion."
+          ],
+          "log": "notes",
+          "optional": true,
+          "noteLabel": "Mobility notes (optional)"
+        }
+      ]
+    }
+  }
+}
