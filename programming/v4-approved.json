@@ -57,6 +57,13 @@
           }
         ]
       }
+    },
+    {
+      "weekId": "2027-01-04",
+      "path": "programming/cycle-1-week-1-2027-01-04.json",
+      "sha256": "ab50181a071ce29988b00a9eca0925400b8c3e00883b7ecbd40b3bd729e689bf",
+      "approved": true,
+      "publishedAt": "2026-12-30T16:34:56.459Z"
     }
   ]
 }
