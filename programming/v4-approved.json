@@ -65,5 +65,14 @@
       "approved": true,
       "publishedAt": "2026-12-30T16:34:56.459Z"
     }
+  ],
+  "mobilityWeeks": [
+    {
+      "weekId": "2027-01-04",
+      "path": "programming/mobility-cycle-1-week-1-2027-01-04.json",
+      "sha256": "0d89dcb9139e21a7921c8d37aca22ab0de40f57d77fa2cf266c06878ad85363a",
+      "approved": true,
+      "publishedAt": "2026-12-30T21:37:24.531Z"
+    }
   ]
 }
