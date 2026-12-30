@@ -1,0 +1,392 @@
+{
+  "program": {
+    "meta": {
+      "title": "Race Ready 2027 | IGNITION",
+      "subtitle": "January 4–10, 2027 · Cycle 1 · Week 1 · Structured Variability",
+      "weekId": "2027-01-04"
+    },
+    "2027-01-04_mon": {
+      "dow": "MON",
+      "name": "TORQUE",
+      "theme": "Strength Contrast & Hypertrophy · 65 min",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "8 min · 2 relaxed rounds",
+          "items": [
+            "60 sec backward walking",
+            "4 alternating shin-box get-ups",
+            "5 deep squat ankle shifts per side",
+            "5 walking lunges with overhead reach per side",
+            "6 light double-KB front squats"
+          ],
+          "log": "notes",
+          "demos": [
+            {
+              "label": "Shin-box transitions",
+              "url": "https://www.youtube.com/watch?v=MvGqnuR4b2c",
+              "itemIndex": 1
+            },
+            {
+              "label": "Deep squat ankle shifts",
+              "url": "https://www.youtube.com/watch?v=I7c16QMGNW8",
+              "itemIndex": 2
+            },
+            {
+              "label": "Walking lunge with overhead reach",
+              "url": "https://www.youtube.com/watch?v=ZREHb_-VRhA",
+              "itemIndex": 3
+            }
+          ]
+        },
+        {
+          "tag": "A — Strength Contrast",
+          "title": "Front Squat · 5 sets (23 min, progressive warm-up included)",
+          "items": [
+            "3 front squats @ 75–82% 1RM",
+            "Rest 30–45 sec",
+            "2 explosive box jumps",
+            "Rest 2–3 min",
+            "Cap at RPE 8."
+          ],
+          "log": "weight",
+          "sets": 5
+        },
+        {
+          "tag": "B — Chest & Back",
+          "title": "Superset · 3 rounds (11 min)",
+          "items": [
+            "10 single-arm DB bench presses per arm",
+            "12 half-kneeling single-arm band lat pulldowns per arm",
+            "Rest 90 sec. RPE 7–8."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "C — Lower Body",
+          "title": "Superset · 3 rounds (8 min)",
+          "items": [
+            "10 DB heel-elevated squats",
+            "8–10 assisted Nordic curls",
+            "Rest 75–90 sec."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "D — Armory",
+          "title": "Tri-set · 2 rounds (8 min)",
+          "items": [
+            "12 Bayesian band curls per arm",
+            "12 single-arm cross-body band triceps extensions per arm",
+            "15 seated DB lateral raises",
+            "Rest 60 sec."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "E — Lower Legs",
+          "title": "Superset · 2 rounds (5 min)",
+          "items": [
+            "12–15 single-leg calf raises per leg",
+            "15 tibialis raises",
+            "Rest 45 sec."
+          ],
+          "log": "notes"
+        }
+      ]
+    },
+    "2027-01-05_tue": {
+      "dow": "TUE",
+      "name": "THE ATHLETE",
+      "theme": "Athleticism · Sprint Power · Aerobic Development · 55–65 min",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "8 min · 2 passes",
+          "items": [
+            "20 sec A-march",
+            "20 sec carioca",
+            "4 inchworms with downward dog",
+            "4 world’s greatest stretches per side",
+            "5 controlled single-leg reaches per side"
+          ],
+          "log": "notes",
+          "demos": [
+            {
+              "label": "A-march",
+              "url": "https://www.youtube.com/watch?v=c8il_EjiBWQ",
+              "itemIndex": 0
+            },
+            {
+              "label": "Carioca",
+              "url": "https://www.youtube.com/watch?v=CMeuCmzKf84",
+              "itemIndex": 1
+            },
+            {
+              "label": "World’s greatest stretch",
+              "url": "https://www.youtube.com/watch?v=9Jsnv8wmN7Y",
+              "itemIndex": 3
+            },
+            {
+              "label": "Single-leg reaches",
+              "url": "https://www.youtube.com/watch?v=3SeIV5Bsg00",
+              "itemIndex": 4
+            }
+          ]
+        },
+        {
+          "tag": "A — Athletic Playground",
+          "title": "4 quality rounds",
+          "items": [
+            "25 ft lateral shuffle with controlled deceleration",
+            "25 ft progressive acceleration",
+            "25 ft backward walking",
+            "20 double-under crossovers or practice",
+            "20–30 sec handstand-walk practice or wall-facing handstand positioning",
+            "Rest as needed. No clock, score or failure."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "B — Sprint Power",
+          "title": "Full-body Assault Bike · 6 accelerations",
+          "items": [
+            "6 × 8-sec accelerations at approximately 90% effort",
+            "90 sec easy pedaling between efforts",
+            "Record peak watts for each effort. Keep hands relaxed."
+          ],
+          "log": "round",
+          "sets": 6
+        },
+        {
+          "tag": "C — Aerobic Exploration",
+          "title": "24 min · One continuous clock",
+          "items": [
+            "8 min AirRunner walk/jog",
+            "6 min BikeErg",
+            "4 min AirRunner walk/jog",
+            "6 min BikeErg",
+            "RPE 4–5."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "D — Movement Finish",
+          "title": "5 minutes",
+          "items": [
+            "Comfortable hip rotations",
+            "Shoulder CARs",
+            "Thoracic rotations"
+          ],
+          "log": "notes",
+          "demos": [
+            {
+              "label": "Shoulder CARs",
+              "url": "https://www.youtube.com/watch?v=7JODWO1K4YI",
+              "itemIndex": 1
+            }
+          ]
+        }
+      ]
+    },
+    "2027-01-06_wed": {
+      "dow": "WED",
+      "name": "IRON & OXYGEN",
+      "theme": "Olympic Power & Aerobic Bodybuilding · 65 min",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "8 min · 2 rounds",
+          "items": [
+            "45 sec easy SkiErg",
+            "5 elephant walks per side",
+            "6 PVC pass-throughs",
+            "4 quadruped thoracic rotations per side",
+            "5 empty-bar muscle cleans"
+          ],
+          "log": "notes",
+          "demos": [
+            {
+              "label": "PVC pass-throughs",
+              "url": "https://www.youtube.com/watch?v=-SjunOgLHOE",
+              "itemIndex": 2
+            },
+            {
+              "label": "Quadruped thoracic rotations",
+              "url": "https://www.youtube.com/watch?v=cLEI3hm98PA",
+              "itemIndex": 3
+            }
+          ]
+        },
+        {
+          "tag": "A — Olympic Power",
+          "title": "Clean & Jerk · Choose Option A or B · 7 sets (19 min)",
+          "items": [
+            "Sets 1–2 @ 55–60%: A — 2 power cleans + 1 split jerk; B — 2 hang power cleans + 1 push jerk",
+            "Sets 3–4 @ 65–70%: A — 1 squat clean + 1 split jerk; B — 1 power clean + 1 push jerk",
+            "Sets 5–7 @ 72–78%: A — 1 clean & jerk; B — 1 power clean + 1 push jerk",
+            "Use established max for the chosen lift combination. Rest 90–120 sec. Prioritize speed and technique."
+          ],
+          "log": "weight",
+          "sets": 7
+        },
+        {
+          "tag": "B — Upper Body",
+          "title": "Superset · 4 rounds (13 min)",
+          "items": [
+            "6–8 weighted parallel-bar dips",
+            "10 three-point DB rows per arm",
+            "Rest 90–120 sec. RPE 7–8."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "C — Aerobic Bodybuilding",
+          "title": "Every 5 min × 3 rounds (15 min)",
+          "items": [
+            "10 lying leg curls",
+            "12 long-lever glute bridges",
+            "8 half-kneeling landmine presses per arm",
+            "90 sec BikeErg",
+            "Rest remainder of interval. Muscular RPE 7; aerobic RPE 4–5."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "D — Armory",
+          "title": "Tri-set · 2 rounds (7 min)",
+          "items": [
+            "12 alternating supinating DB curls per arm",
+            "12 EZ-bar lying triceps extensions",
+            "10 reverse crunches with controlled lowering",
+            "Rest 60 sec."
+          ],
+          "log": "notes"
+        }
+      ]
+    },
+    "2027-01-07_thu": {
+      "dow": "THU",
+      "name": "UNWIND",
+      "theme": "Optional Active Recovery · 25–30 min",
+      "blocks": [
+        {
+          "tag": "Optional Aerobic Recovery",
+          "title": "15–20 min",
+          "items": [
+            "Outdoor walk or comfortable cycling."
+          ],
+          "log": "notes",
+          "optional": true
+        },
+        {
+          "tag": "Optional Ground Flow",
+          "title": "Approximately 10 min",
+          "items": [
+            "90/90 hip switches",
+            "Adductor rockbacks",
+            "Downward dog to cobra",
+            "Shin-box transitions",
+            "Supported deep squat holds",
+            "Side-lying thoracic windmills",
+            "Controlled shoulder rotations",
+            "Spend longer on restricted areas without forcing range of motion. Full rest is also appropriate."
+          ],
+          "log": "notes",
+          "optional": true,
+          "demos": [
+            {
+              "label": "Adductor rockbacks",
+              "url": "https://www.youtube.com/watch?v=J8OQT6wd_PQ",
+              "itemIndex": 1
+            },
+            {
+              "label": "Shin-box transitions",
+              "url": "https://www.youtube.com/watch?v=MvGqnuR4b2c",
+              "itemIndex": 3
+            }
+          ]
+        }
+      ]
+    },
+    "2027-01-08_fri": {
+      "dow": "FRI",
+      "name": "STARTING LINE",
+      "theme": "Performance Primer · 30–35 min",
+      "blocks": [
+        {
+          "tag": "Build Readiness",
+          "title": "6–8 min · 2 rounds",
+          "items": [
+            "45 sec BikeErg",
+            "5 squat-to-stands",
+            "5 standing windmills per side",
+            "6 prone swimmers",
+            "5 alternating reverse lunges with overhead reach per side"
+          ],
+          "log": "notes",
+          "demos": [
+            {
+              "label": "Prone swimmers",
+              "url": "https://www.youtube.com/watch?v=MWv37t-HUKg",
+              "itemIndex": 3
+            }
+          ]
+        },
+        {
+          "tag": "A — Athletic Primer",
+          "title": "3 relaxed rounds",
+          "items": [
+            "3 light barbell push presses",
+            "3 low box jumps",
+            "8 band serratus punches per arm",
+            "20 sec single-leg balance per leg",
+            "Rest 60–90 sec."
+          ],
+          "log": "notes"
+        },
+        {
+          "tag": "B — Aerobic Flush",
+          "title": "15 min",
+          "items": [
+            "BikeErg or outdoor cycling, RPE 3–4.",
+            "At minutes 5, 10 and 14, increase cadence for 5 sec (not a sprint)."
+          ],
+          "log": "notes"
+        }
+      ]
+    },
+    "2027-01-09_sat": {
+      "dow": "SAT",
+      "name": "Upcoming Podium",
+      "theme": "Honda Legends · Official January event",
+      "blocks": [
+        {
+          "tag": "Official Podium",
+          "title": "Scheduled release",
+          "items": [
+            "The official event opens Sunday, January 3 at midnight Central and closes Saturday, January 9 at 11:59 p.m. Central. Open the Podiums tab or this calendar entry to log the result."
+          ],
+          "log": "notes"
+        }
+      ],
+      "podiumRelease": "2027-trx250r-first"
+    },
+    "2027-01-10_sun": {
+      "dow": "SUN",
+      "name": "OFF THE CLOCK",
+      "theme": "Rest & Recreation",
+      "blocks": [
+        {
+          "tag": "Rest",
+          "title": "No mandatory training",
+          "items": [
+            "Rest, family time, recreational activity or gentle movement."
+          ],
+          "log": "notes",
+          "optional": true
+        }
+      ]
+    }
+  }
+}
